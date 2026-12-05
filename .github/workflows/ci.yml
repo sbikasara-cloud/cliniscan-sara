@@ -25,8 +25,8 @@ jobs:
         env:
           REPO_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          echo "## CliniScan : métriques (classe positive = maligne)" > report.md
+          echo "## CliniScan : metriques (classe positive = maligne)" > report.md
           echo '```' >> report.md
           cat artifacts/metrics.txt >> report.md
           echo '```' >> report.md
-          cml comment report.md
+          cml comment create report.md
